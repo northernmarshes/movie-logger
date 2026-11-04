@@ -1571,3 +1571,4 @@
 |2026-10-15|The Lighthouse|Lighthouse|2019|9|
 |2026-10-29|You Can See Everything|Zobaczysz wszystko|2026|8|
 |2026-10-31|ノロイ|Noroi|2005|7|
+|2026-11-04|The Platform Master|The Platform Master|2019|7|
