@@ -1572,3 +1572,4 @@
 |2026-10-29|You Can See Everything|Zobaczysz wszystko|2026|8|
 |2026-10-31|ノロイ|Noroi|2005|7|
 |2026-11-04|The Platform Master|The Platform Master|2019|7|
+|2026-11-12|The Golden Spurtle|Najlepsza owsianka na świecie|2025|6|
