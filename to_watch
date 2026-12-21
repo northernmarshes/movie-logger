@@ -1,0 +1,24 @@
+# !/usr/bin/env bash
+
+file="./to_watch.md"
+
+function yes_or_no {
+  while true; do
+    read -p "$* [y/n]: " yn
+    case $yn in
+    [Yy]*) return 0 ;;
+    [Nn]*)
+      echo "Aborted - try again!"
+      return 1
+      ;;
+    esac
+  done
+}
+
+read -p 'Enter the original title: ' original_title
+read -p 'And the translated title: ' translated_title
+read -p 'And the year: ' year
+echo
+echo "| $original_title | $translated_title | $year |"
+echo
+yes_or_no "Do you want to add:" && echo "|$original_title|$translated_title|$year|" >>$file && echo "Daj se!"
