@@ -18,7 +18,8 @@ function yes_or_no {
 read -p 'Enter the original title: ' original_title
 read -p 'And the translated title: ' translated_title
 read -p 'And the year: ' year
+read -p 'And the running time: ' time
 echo
-echo "| $original_title | $translated_title | $year |"
+echo "| $original_title | $translated_title | $year | $time |"
 echo
-yes_or_no "Do you want to add:" && echo "|$original_title|$translated_title|$year|" >>$file && echo "Daj se!"
+yes_or_no "Do you want to add:" && echo "|$original_title|$translated_title|$year|$time|" >>$file && echo "Daj se!"
