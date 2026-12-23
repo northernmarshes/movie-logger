@@ -26,7 +26,12 @@ echo "| $now | $original_title | $translated_title | $year | $rating |"
 echo
 yes_or_no "Do you want to add:" && echo "|$now|$original_title|$translated_title|$year|$rating|" >>$file && echo "Film data saved!"
 
-echo
-grep "$original_title" ./to_watch.md
-echo
-yes_or_no "Should I delete above line(s) from $file2 file?" && sed -i "/$original_title/d" ./to_watch.md && echo "Position deleted from $file2"
+if cat $file2 | grep -q "$original_title"; then
+  echo
+  grep "$original_title" $file2
+  echo
+  yes_or_no "Should I delete above line(s) from $file2 file?" && sed -i "/$original_title/d" ./to_watch.md && echo "Position deleted from $file2"
+else
+  echo
+  echo Movie was not listed in the $file2 file
+fi
