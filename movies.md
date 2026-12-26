@@ -1573,3 +1573,4 @@
 |2026-10-31|ノロイ|Noroi|2005|7|
 |2026-11-04|The Platform Master|The Platform Master|2019|7|
 |2026-11-12|The Golden Spurtle|Najlepsza owsianka na świecie|2025|6|
+|2026-12-26|泣きたい私は猫をかぶる|A Whisker Away|2020|3|
