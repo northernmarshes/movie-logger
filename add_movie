@@ -26,7 +26,7 @@ echo "| $now | $original_title | $translated_title | $year | $rating |"
 echo
 yes_or_no "Do you want to add:" && echo "|$now|$original_title|$translated_title|$year|$rating|" >>$file && echo "Film data saved!"
 
-if cat $file2 | grep -q "$original_title"; then
+if cat $file2 | grep -qi "$original_title"; then
   echo
   grep "$original_title" $file2
   echo
