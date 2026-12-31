@@ -1574,3 +1574,4 @@
 |2026-11-04|The Platform Master|The Platform Master|2019|7|
 |2026-11-12|The Golden Spurtle|Najlepsza owsianka na świecie|2025|6|
 |2026-12-26|泣きたい私は猫をかぶる|A Whisker Away|2020|3|
+|2026-12-31|Obsession|Obsesja|2025|4|
